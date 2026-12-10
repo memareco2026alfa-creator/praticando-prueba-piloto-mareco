@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** https://gamma.app/docs/INFORME-DE-DIAGNOSTICO-Y-ACOMPANAMIENTO-PEDAGOGICO-jtb4r47n7zy8shz
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
